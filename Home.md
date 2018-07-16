@@ -1,7 +1,7 @@
 # 园区视觉语义分割数据标注项目
 ![image](https://github.com/tinghsienchin/campus-data-set/blob/master/7886555a9d7b0ea7a97a27c7a1a35fb1.jpg)
 ## [概述](https://github.com/tinghsienchin/campus-data-set/wiki/概述)
-## [项目目标](https://github.com/tinghsienchin/campus-data-set/wiki/项目目标/_edit)
+## [项目目标](https://github.com/tinghsienchin/campus-data-set/wiki/项目目标)
 ## 现有成果
 ## 项目进展 
 ## [本周计划](https://github.com/tinghsienchin/campus-data-set/wiki/本周计划)
