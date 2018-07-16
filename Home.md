@@ -3,7 +3,7 @@
 ## [概述](https://github.com/tinghsienchin/campus-data-set/wiki/概述)
 ## 项目目标
 ## 现有成果
-## 项目进展 
+## [项目进展](https://github.com/tinghsienchin/campus-data-set/wiki/本周计划) 
 ## 本周计划
 ## 未来一周计划
 ## 每周周报
