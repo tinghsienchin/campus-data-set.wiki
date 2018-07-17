@@ -8,7 +8,6 @@
 ###  [正在进行](https://github.com/tinghsienchin/campus-data-set/wiki/项目施工中👷%E2%80%8D♀%EF%B8%8F👷)
 ##  PLAN 
 ## [本周计划](https://github.com/tinghsienchin/campus-data-set/wiki/本周计划)
-## [每周周报]()
 ## CALL US NOW
 ### [有话点这里](https://github.com/tinghsienchin/campus-data-set/wiki/思想碰撞💥)
 
