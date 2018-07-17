@@ -1,2 +1,3 @@
 ## 本周计划
-[7.]
+### [7.9~7.16](https://github.com/tinghsienchin/campus-data-set/wiki/7.9~7.16)
+### [7.16~7.23]()
